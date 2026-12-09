@@ -1,10 +1,4 @@
-[meta]
-name = "fd"
-description = "fd/fdfind 筛选条件与 -x/-X 组合的常用用法"
-url = ""
-
 examples = []
-
 [[hit]]
 command = "fd <pattern>"
 description = "默认正则、智能大小写找文件（遵守 .gitignore 等）"
@@ -15,7 +9,7 @@ description = "列出文件的详细信息（类似 ls -l），并跟踪符号�
 
 [[hit]]
 command = "fd -u <pattern>"
-description = "全盘找，包含隐藏文件与忽略项（-u = --hidden --no-ignore）"
+description = "全盘找，包含隐藏文件与忽略项（-u = -H/--hidden -I/--no-ignore）"
 
 [[hit]]
 command = "fd -tf <pattern>"
@@ -56,3 +50,13 @@ description = "把所有结果一次性喂给命令（-X），适合 vim/tar/wc 
 [[hit]]
 command = "fd -0 <pattern> | xargs -0 <cmd>"
 description = "安全管道，-0 用 NUL 分隔，避免空格/换行导致的问题"
+
+[[hit]]
+command = "fd -u -e apk"
+description = "忽略 ignore 规则、忽略 .* 等隐藏行为，查找后缀为 apk 的文件"
+
+[meta]
+name = "fd"
+description = "fd/fdfind 筛选条件与 -x/-X 组合的常用用法"
+url = ""
+examples = []

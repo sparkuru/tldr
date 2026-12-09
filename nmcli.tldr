@@ -1,10 +1,4 @@
-[meta]
-name = "nmcli"
-description = "用于管理 NetworkManager 网络连接的命令行工具"
-url = "https://man7.org/linux/man-pages/man1/nmcli.1.html"
-
 examples = []
-
 [[hit]]
 command = "nmcli dev wifi hotspot ifname <interface> ssid <ssid> password <password>"
 description = "创建 Wi-Fi 热点"
@@ -20,3 +14,17 @@ description = "为指定连接设置静态 IP 地址"
 [[hit]]
 command = "nmcli dev wifi list"
 description = "扫描周围的 Wi-Fi 信息"
+
+[[hit]]
+command = "nmcli device wifi connect \"WIFI_SSID\" password \"PASSWORD\""
+description = "nmcli 连接到 wifi"
+
+[[hit]]
+command = "nmcli -f NAME,DEVICE,AUTOCONNECT connection show"
+description = "通过 nmcli 查看网卡自动连接情况"
+
+[meta]
+name = "nmcli"
+description = "用于管理 NetworkManager 网络连接的命令行工具"
+url = "https://man7.org/linux/man-pages/man1/nmcli.1.html"
+examples = []

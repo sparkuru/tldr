@@ -1,5 +1,4 @@
 examples = []
-
 [[hit]]
 command = "ip route replace default via 192.168.9.1 dev eth0 proto static metric 900"
 description = "修改路由优先级"
@@ -15,6 +14,10 @@ description = "手动测试到指定 ip 的路由"
 [[hit]]
 command = "ip -s link"
 description = "查看当前网卡 io 情况"
+
+[[hit]]
+command = "sudo ip r add 192.168.10.0/24 via 192.168.9.2 dev eth0 proto static metric 200"
+description = "路由整个网段的情况下，需要 x.x.x.0/24；如果路由单个 ip，需要 x.x.x.1/32"
 
 [meta]
 name = "ip"

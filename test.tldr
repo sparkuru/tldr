@@ -1,0 +1,9 @@
+examples = []
+[[hit]]
+command = "test -e /etc/passwd && echo 1 || echo 0"
+description = "使用 test 判断路径是否存在，达到 do_sth if A else B 的三元判断；`[ -e /etc/passwd ]` 也是类似的用法"
+
+[meta]
+name = "test"
+description = "Quick reference for test"
+url = ""
